@@ -13,7 +13,7 @@ This rule forbids `for` loops where the counter variable changes in such a way t
 
 Examples of **incorrect** code for this rule:
 
-:::incorrect
+::: incorrect
 
 ```js
 /*eslint for-direction: "error"*/
@@ -47,7 +47,7 @@ for (let i = 0; i < 10; i += n) {
 
 Examples of **correct** code for this rule:
 
-:::correct
+::: correct
 
 ```js
 /*eslint for-direction: "error"*/
